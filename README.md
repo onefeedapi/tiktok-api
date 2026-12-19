@@ -29,3 +29,9 @@ python3 report.py --live "coffee" --max-price 0.02
 ```
 
 实际查询使用 GET /v1/tiktok/videos/search，按最新发布排序，只取一页。即使 has_more 为真也不会自动翻页。重复运行会发起新请求，空结果及部分异常也可能收费。请勿把密钥提交到仓库。
+
+**[TikTok 周度比较](https://onefeedapi.com/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api&utm_content=field_note)**
+
+在周三做报告时，先标记本周只有三天。按相同天数比较两周，并保留每周样本量。
+
+Flag incomplete weeks and compare the same weekdays before drawing conclusions.
