@@ -1,10 +1,18 @@
-# TikTok API · Compare weekly video like rates
+# TikTok 视频搜索 API 与点赞率比较 · TikTok video search API and like rates
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api&utm_content=readme_en)
+
+| 中文接口文档 | API reference |
+|---|---|
+| [TikTok 视频搜索](https://onefeedapi.com/zh/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api&utm_content=reference_zh) | [TikTok video search](https://onefeedapi.com/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api&utm_content=reference_en) |
 
 Which recent videos earned more likes per view? Search one page of TikTok videos posted in the last week, then compare likes divided by views. This sample ranks the returned page only. It cannot estimate unique viewers or a platform-wide trend.
 
 按关键词查近一周发布的 TikTok 视频，在单页内按点赞率排序。缺少点赞数、缺少播放量或播放量为零时显示 null。样例中 C 的播放量低于 A，点赞率却更高，分别为 7.5% 和 2%。
 
-[API reference](https://onefeedapi.com/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api) · [中文文档](https://onefeedapi.com/zh/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api)
+[API reference](https://onefeedapi.com/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api) · [中文文档](https://onefeedapi.com/zh/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api)
 
 ## Offline · 免费离线示例
 
