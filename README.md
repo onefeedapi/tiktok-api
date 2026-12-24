@@ -29,14 +29,14 @@ To analyze an existing response, run `python3 report.py --input response.json`. 
 
 ## Optional paid search · 可选付费查询
 
-Install the [Python SDK](https://github.com/onefeedapi/onefeedapi-python) and set ONEFEED_API_KEY in your local secret manager. Review current pricing first. The example allows up to USD 0.02 per run. Empty results and some errors can incur charges. Each new run uses a new idempotency key.
+Install the [Python SDK](https://github.com/onefeedapi/onefeedapi-python) and set ONEFEED_API_KEY in your local secret manager. Review current pricing first. The example allows up to USD 0.02 per run. Successful empty pages may use credits. Failed requests are free. Each new run uses a new idempotency key.
 
 ```sh
 python3 -m pip install onefeedapi
 python3 report.py --live "coffee" --max-price 0.02
 ```
 
-实际查询使用 GET /v1/tiktok/videos/search，按最新发布排序，只取一页。即使 has_more 为真也不会自动翻页。重复运行会发起新请求，空结果及部分异常也可能收费。请勿把密钥提交到仓库。
+实际查询使用 GET /v1/tiktok/videos/search，按最新发布排序，只取一页。即使 has_more 为真也不会自动翻页。重复运行会发起新请求，失败请求不扣费，成功返回空列表可能计费。请勿把密钥提交到仓库。
 
 **[TikTok 周度比较](https://onefeedapi.com/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=tiktok-api&utm_content=field_note)**
 
